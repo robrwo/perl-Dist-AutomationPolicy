@@ -42,15 +42,6 @@ and whether there are automated actions run by the maintainers.
 
 This is separate but complimentary to including an `AI_POLICY.md` or `CONTRIBUTING.md` file in the distribution.
 
-# RECENT CHANGES
-
-Changes for version v0.2.2 (2026-05-21)
-
-- Bug Fixes
-    - Fix bug when JSON::XS is used as the backend.
-
-See the `Changes` file for more details.
-
 # REQUIREMENTS
 
 This module lists the following modules as runtime dependencies:
