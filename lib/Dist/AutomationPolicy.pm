@@ -15,7 +15,7 @@ use namespace::clean;
 
 use experimental qw( postderef signatures );
 
-our $VERSION = 'v0.2.3';
+our $VERSION = 'v0.2.4';
 
 # ABSTRACT: generate and parse distribution automation policies
 
