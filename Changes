@@ -1,6 +1,9 @@
 Revision history for {{ $dist->name }}:
 
 {{$NEXT}}
+  [Security]
+  - Changed from_json to ignore keys that are not part of the format.
+    This allowed one to set other attributes such as the filename. (CVE-2026-158426)
 
 v0.2.2    2026-05-21 14:23:16+01:00 Europe/London
   [Bug Fixes]

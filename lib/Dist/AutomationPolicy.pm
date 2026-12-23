@@ -318,6 +318,10 @@ my $file = path( dist_file( __PACKAGE__ =~ s/::/-/gr, "automation-policy-schema.
 
 my $schema = JSON::Schema::Validate->new( $json->decode( $file->slurp_raw ), compile => 1, );
 
+my @KEYS = qw(
+  version distribution description document code_generation automated_contributions automated_actions models
+);
+
 =method data
 
   my %data = $pol->data->%*;
@@ -504,6 +508,8 @@ or
 
 This is an alternative constructor that accepts a JSON string or hash reference of L</data>.
 
+Keys that are not part of the policy file format, such as C<filename> or C<template>, are ignored.
+
 =cut
 
 sub from_json( $class, @args ) {
@@ -520,7 +526,9 @@ sub from_json( $class, @args ) {
     $args{json} = $json->decode( $args{json} ) unless ref( $args{json} );
 
     if ( my $res = $schema->validate( $args{json} ) ) {
-        return $class->new( $args{json} );
+        # Only pass on keys that are part of the file format, and ignore other attributes.
+        my %data = map { $_ => $args{json}{$_} } grep { exists $args{json}{$_} } @KEYS;
+        return $class->new( \%data );
     }
     else {
         croak $_ for $res->errors;
