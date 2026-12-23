@@ -50,6 +50,7 @@ Changes for version v0.2.3 (2026-12-23)
     - Changed from\_json to ignore keys that are not part of the format. This allowed one to set other attributes such as the filename. (CVE-2026-158426)
 - Documentation
     - Fixed typos in the Changes file.
+    - Added AI\_POLICY.md.
 - Toolchain
     - Sign release using sigstore.
 

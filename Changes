@@ -8,6 +8,8 @@ Revision history for {{ $dist->name }}:
   [Documentation]
   - Fixed typos in the Changes file.
 
+  - Added AI_POLICY.md.
+
   [Toolchain]
   - Sign release using sigstore.
 
