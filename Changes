@@ -8,6 +8,9 @@ Revision history for {{ $dist->name }}:
   [Documentation]
   - Fixed typos in the Changes file.
 
+  [Toolchain]
+  - Sign release using sigstore.
+
 v0.2.2    2026-05-21 14:23:16+01:00 Europe/London
   [Bug Fixes]
   - Fixed bug when JSON::XS is used as the backend.
