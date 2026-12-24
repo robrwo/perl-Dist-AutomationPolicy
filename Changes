@@ -1,6 +1,8 @@
 Revision history for {{ $dist->name }}:
 
 {{$NEXT}}
+  [Security]
+  - Increased the recommended minimum versions of some prerequisites with known fixed security vulnerabities.
 
 v0.2.3    2026-12-23 16:48:35+00:00 Europe/London
   [Security]

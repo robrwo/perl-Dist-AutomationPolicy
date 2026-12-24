@@ -42,6 +42,15 @@ and whether there are automated actions run by the maintainers.
 
 This is separate but complimentary to including an `AI_POLICY.md` or `CONTRIBUTING.md` file in the distribution.
 
+# RECENT CHANGES
+
+Changes for version v0.2.4 (2026-12-24)
+
+- Security
+    - Increased the recommended minimum versions of some prerequisites with known fixed security vulnerabities.
+
+See the `Changes` file for more details.
+
 # REQUIREMENTS
 
 This module lists the following modules as runtime dependencies:
