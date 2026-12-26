@@ -44,7 +44,7 @@ This is separate but complimentary to including an `AI_POLICY.md` or `CONTRIBUTI
 
 # RECENT CHANGES
 
-Changes for version v0.2.4 (2026-12-24)
+Changes for version v0.2.4 (2026-12-26)
 
 - Security
     - Increased the recommended minimum versions of some prerequisites with known fixed security vulnerabities.
